@@ -1,0 +1,34 @@
+Global Solution
+SkillMatch – Requalificação Profissional Inteligente
+
+Membros do Grupo:
+Pietro Abrahamian - RM561469
+Augusto Buguas Rodrigues - RM563858
+Lucas Grillo Alcântara - RM561413
+
+Como Rodar o Projeto (API + Teste):
+1. Abra um terminal (CMD, PowerShell, etc.) nesta pasta.
+2. Instale todas as bibliotecas necessárias executando: pip install flask flask-cors numpy scikit-learn joblib requests
+
+Execução (Requer 2 Terminais)
+
+Este teste precisa de dois terminais abertos em simultâneo na pasta do projeto.
+
+No Terminal 1: Iniciar o Servidor da API
+
+1. No primeiro terminal, execute o servidor Flask (`app.py`):
+    python app.py
+2. O servidor irá iniciar e começará a escutar na porta 5000. Você verá uma saída parecida com:
+    Running on http://0.0.0.0:5000
+3. Deixe este terminal aberto.
+
+No Terminal 2: Executar o Script de Teste
+
+1. Abra um novo terminal.
+2. Navegue até esta mesma pasta.
+3. Execute o script `test_api.py`:
+    python test_api.py
+
+Resultado Esperado
+
+O Terminal 2 (onde executou o `test_api.py`) irá enviar um JSON de exemplo para a API e mostrará o resultado da requisição, confirmando que a API está a funcionar corretamente.
